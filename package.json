@@ -1,0 +1,12 @@
+{
+  "name": "image-wall",
+  "version": "1.0.0",
+  "description": "Génère un collage photo aléatoire à partir d'un dossier d'images",
+  "main": "collage.js",
+  "scripts": {
+    "start": "node collage.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

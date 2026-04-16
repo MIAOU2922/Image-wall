@@ -1,0 +1,4 @@
+node_modules/
+collage.jpg
+*.jpg
+!photos/

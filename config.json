@@ -1,0 +1,37 @@
+{
+  "_commentaire": "Fichier de configuration du générateur de collage — modifie les valeurs ci-dessous selon tes besoins.",
+
+  "canvas": {
+    "_aide": "Taille de l'image de sortie en pixels.",
+    "largeur": 7680,
+    "hauteur": 4320
+  },
+
+  "vignettes": {
+    "_aide": "Taille des photos dans le collage. 'coteLong' = taille du plus grand côté. L'autre côté est calculé automatiquement pour garder les proportions (portrait / paysage / carré).",
+    "coteLong": 400
+  },
+
+  "rotation": {
+    "_aide": "Angle de rotation aléatoire maximum en degrés. Mettre 0 pour garder toutes les images droites.",
+    "maxDegres": 0
+  },
+
+  "chevauchement": {
+    "_aide": "Contrôle à quel point les photos peuvent se superposer.\n  'tentatives' : plus c'est élevé, moins il y a de chevauchement (mais plus c'est lent).\n  'fractionMax' : part maximale d'une image qui peut être cachée par une autre (0 = jamais, 1 = totalement autorisé).",
+    "tentatives": 100,
+    "fractionMax": 0.05
+  },
+
+  "fond": {
+    "_aide": "Couleur de fond du collage (valeurs Rouge, Vert, Bleu entre 0 et 255).",
+    "r": 20,
+    "g": 20,
+    "b": 20
+  },
+
+  "extensions": {
+    "_aide": "Types de fichiers images acceptés.",
+    "liste": [".jpg", ".jpeg", ".png", ".webp", ".tiff", ".gif", ".avif"]
+  }
+}
