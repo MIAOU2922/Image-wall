@@ -20,7 +20,7 @@
   "chevauchement": {
     "_aide": "Contrôle à quel point les photos peuvent se superposer.\n  'tentatives' : plus c'est élevé, moins il y a de chevauchement (mais plus c'est lent).\n  'fractionMax' : part maximale d'une image qui peut être cachée par une autre (0 = jamais, 1 = totalement autorisé).",
     "tentatives": 100,
-    "fractionMax": 0.05
+    "fractionMax": 0.01
   },
 
   "fond": {

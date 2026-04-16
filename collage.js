@@ -29,7 +29,7 @@ const CONFIG = {
   maxRotation:       raw.rotation.maxDegres,
   placementAttempts: raw.chevauchement.tentatives,
   maxOverlapFraction:raw.chevauchement.fractionMax,
-  background:        raw.fond,
+  background:        { r: raw.fond.r, g: raw.fond.g, b: raw.fond.b },
   extensions:        raw.extensions.liste,
 };
 // ─────────────────────────────────────────────────────────────────────────────
